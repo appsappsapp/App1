@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Train</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#111418">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Train">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<main id="main"></main>
+<div id="tm" hidden></div>
+<div id="sc" hidden></div>
+<nav>
+<button data-a="tab" data-t="today">Today</button>
+<button data-a="tab" data-t="cal">Calendar</button>
+<button data-a="tab" data-t="food">Food</button>
+<button data-a="tab" data-t="prog">Progress</button>
+<button data-a="tab" data-t="more">More</button>
+</nav>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
+</body></html>
